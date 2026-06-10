@@ -44,3 +44,18 @@ A nice UI that lets users easily navigate the application without being lost in 
 **'DiscoveryFragment.java' & 'fragment_discovery.xml'**: Add a UI screen structure to create the "Welcome to Final-Cut!" interface.
 
 **'Intents/Bundles Blueprint'**: Added intent frameworks to pass data to external media players or web browsers to allow the video trailers to playback.
+
+
+## Module 3 Breakdown: 
+
+* **'ScrollView Framework'**: To ensure responsive screen we added support for various displays and aspect ratios to the application
+
+* **'LinearLayout Configuration'**: We added a model that allows boundaries to be clearly dilineated without clogging up the screen.
+
+* **'TextView Architecture'**: We added a stylish set of text views that look clean and are easy to read.
+
+* **'RadioGroup & RadioButtons'**: Added user input buttons to permit the filtering of genres.
+
+* **'CheckBox Widgets'**: Added input check boxes for users to input their personal streaming service filters as well.
+
+* **'Button UI Action Trigger'**: Added a "Generate Movie Recommendation" button which will map to randomly select a movie once the database is connected.
