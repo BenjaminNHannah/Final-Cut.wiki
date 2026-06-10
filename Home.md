@@ -1,5 +1,4 @@
 # Final-Cut
-## Module 1 Breakdown: 
 
 
 ##  Overview
@@ -35,7 +34,9 @@ The application will be available on modern mobile Operating Systems such as And
 A nice UI that lets users easily navigate the application without being lost in difficult menus or having to encounter a learning curve just to utilize the application.
 
 ## Module 1 Breakdown:
+
 **'Initial project outline'**: I submitted the initial project outline and description.
+
 **'Created initial ReadMe and Wiki Page'**
 
 ## Module 2 Breakdown: 
@@ -53,7 +54,7 @@ A nice UI that lets users easily navigate the application without being lost in 
 
 **'ScrollView Framework'**: To ensure responsive screen we added support for various displays and aspect ratios to the application
 
-**'LinearLayout Configuration'**: We added a model that allows boundaries to be clearly dilineated without clogging up the screen.
+**'LinearLayout Configuration'**: We added a model that allows boundaries to be clearly delineated without clogging up the screen.
 
 **'TextView Architecture'**: We added a stylish set of text views that look clean and are easy to read.
 
@@ -69,4 +70,12 @@ A nice UI that lets users easily navigate the application without being lost in 
 
 **'WebView Layout'**: Added a WebView layout to be a place holder for upcoming trailers in the future.
 
-**'Updated Layout'**: Added some updated layout structure for neater UI elements.
+**'Updated Layout'**: Added some updated layout structure for neater UI elements.|
+
+## Module 5 Breakdown: 
+
+**'Persistent UI States'**: Added persistent streaming service checkboxes and radio buttons for preferred genres in the UI for users.
+
+**'Data Architecture Outline'**: Added a structure such that later on we will be able to utilize a database and content query management service for large lists of movies and data in an effective way.
+
+**'SharedPreferences'**: Added simple data preservation to keep user's filter choices stored under MODE_PRIVATE.
