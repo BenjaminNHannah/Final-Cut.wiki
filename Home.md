@@ -32,7 +32,7 @@ The application will be available on modern mobile Operating Systems such as And
 ## 🎨 Design
 A nice UI that lets users easily navigate the application without being lost in difficult menus or having to encounter a learning curve just to utilize the application.
 
-======================================= Module 2 Documentation: Basic Architecture implemented =======================================
+============ Module 2 Documentation: Basic Architecture implemented ============
 
 ## Module 2 Breakdown: 
 
