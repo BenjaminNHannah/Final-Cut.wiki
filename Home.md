@@ -1,4 +1,4 @@
-# Final-Cut
+# Final-Cut - Module 1
 
 ## ℹ️ Overview
 Final-Cut is a useful application intended to offer users the ability to quickly select a movie to watch and avoid endless scrolling. It features an interactive genre filtering system that curates recommendations according to simple preferences. It also offers links to trailers and current streaming services for ease of access.
@@ -31,3 +31,15 @@ The application will be available on modern mobile Operating Systems such as And
 
 ## 🎨 Design
 A nice UI that lets users easily navigate the application without being lost in difficult menus or having to encounter a learning curve just to utilize the application.
+
+======================================= Module 2 Documentation: Basic Architecture implemented =======================================
+
+## Module 2 Breakdown: 
+
+**'AndroidManifest.xml:'** Declared 'MainActivity' as primary launch entry point for the app.
+
+**'MainActivity.java:'** Is the UI Shell, it uses FragmentManager and FragmentTransaction to create the user interface screen configuration. 
+
+**'DiscoveryFragment.java' & 'fragment_discovery.xml'**: Add a UI screen structure to create the "Welcome to Final-Cut!" interface.
+
+**'Intents/Bundles Blueprint'**: Added intent frameworks to pass data to external media players or web browsers to allow the video trailers to playback.
