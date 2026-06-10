@@ -1,4 +1,6 @@
-# Final-Cut - Module 1
+# Final-Cut
+## Module 1 Breakdown: 
+
 
 ## ℹ️ Overview
 Final-Cut is a useful application intended to offer users the ability to quickly select a movie to watch and avoid endless scrolling. It features an interactive genre filtering system that curates recommendations according to simple preferences. It also offers links to trailers and current streaming services for ease of access.
@@ -32,7 +34,6 @@ The application will be available on modern mobile Operating Systems such as And
 ## 🎨 Design
 A nice UI that lets users easily navigate the application without being lost in difficult menus or having to encounter a learning curve just to utilize the application.
 
-============ Module 2 Documentation: Basic Architecture implemented ============
 
 ## Module 2 Breakdown: 
 
