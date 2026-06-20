@@ -88,5 +88,7 @@ A nice UI that lets users easily navigate the application without being lost in 
 ## Module 7 Breakdown:
 
 **'Internet permissions'**: Added the INTERNET permission to permit the application to make network connections.
+
 **'Live movie APIs'**: Added the ability to connect to The Movie Database (TMDB) in order to pull real time movie information from their servers to give users a complete movie database to generate recommendations from!
+
 **'Movie Posters'**: Added the ability for the app to pull movie posters in order to display an image related to the movie recommendation.
