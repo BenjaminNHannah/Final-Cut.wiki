@@ -79,3 +79,7 @@ A nice UI that lets users easily navigate the application without being lost in 
 **'Data Architecture Outline'**: Added a structure such that later on we will be able to utilize a database and content query management service for large lists of movies and data in an effective way.
 
 **'SharedPreferences'**: Added simple data preservation to keep user's filter choices stored under MODE_PRIVATE.
+
+## Module 6 Breakdown:
+
+**'Messaging and Sharing**: Added the ability to invite a friend to a movie night via text messaging or email by using Intents to send SMS. The shared message can reference the currently selected genre. 
